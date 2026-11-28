@@ -67,7 +67,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Open http://localhost:8000. Set `BACKEND_URL` at the top of `app.js` to `http://localhost:5000` for local use.
 
-### Windows Setup
+### Windows Setup Instructions
 
 1. Install Python 3.11 or 3.12.
 2. Clone the repository and open the project folder.
